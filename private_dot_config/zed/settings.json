@@ -60,7 +60,7 @@
 
   "cli_default_open_behavior": "existing_window",
 
-  "preferred_line_length": 80,
+  "preferred_line_length": 100,
   "soft_wrap": "bounded",
   "tab_size": 2,
   "show_whitespaces": "selection",
