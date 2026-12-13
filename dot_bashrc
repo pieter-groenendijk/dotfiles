@@ -6,7 +6,8 @@
 
 # Terminal config
 alias ls='ls --color=auto'
-PS1='[\u@\h \W]\$ '
+# PS1=username dir $ command
+PS1="\u \W \$ "
 export PATH="$HOME/.local/bin:$PATH"
 
 # Preparing XDG_RUNTIME_DIR
