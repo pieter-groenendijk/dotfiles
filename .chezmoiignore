@@ -1,11 +1,14 @@
+# Files ignored by all
 readme.md
 
+# Files ignored by 'comptop'; or in other words, if not 'comptop', ignore its configuration.
 {{- if ne .chezmoi.hostname "comptop" }}
   .bashrc
   .bash_profile
   install-packages-comptop.sh
 {{- end }}
 
+# Files ignored by 'compjeuterpc'; or in other words, if not 'compjeuterpc', ignore its configuration.
 {{- if ne .chezmoi.hostname "compjeuterpc" }}
   install-packages-compjeuterpc.sh
 {{- end }}
