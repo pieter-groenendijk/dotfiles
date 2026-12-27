@@ -37,3 +37,7 @@ To be described
   - [x] Get key composing working
   - [ ] Integrate into systemd
   - [ ] Remove unnecessary / old DE files and applications
+  - [ ] Dark mode / light mode
+    - [ ] Automatic
+  - [ ] Theming
+  - [ ] Multi-monitor keybinds/controls
