@@ -1,22 +1,24 @@
 #!/bin/bash
 # TODO: All packages, and maybe I should do some setup as well?
 
-echo "installing packages"
-echo "installing 'compjeuterpc' packages"
-
-echo "updating before installing packages"
+echo "pre-updating"
 sudo pacman --sync --refresh --sysupgrade
 
-echo "installing repos & AUR helper"
-# TODO: clone its repo and install like that
-# sudo pacman --sync yay
+echo "installing AUR-helper"
+sudo pacman --sync --needed base-devel git
+yaySrcDir="yay-src"
+git clone https://aur.archlinux.org/yay.git "$yaySrcDir"
+cd "$yaySrcDir"
+makepkg -si
+cd -
+rm -r "$yaySrcDir"
 
-yay --sync \
+echo "installing packages"
+yay --sync --needed \
   linux \
   linux-firmware \
   amd-ucode \
   base-devel \
-  cosmic \
   networkmanager \
   bluez \
   bluez-utils \
@@ -47,6 +49,7 @@ yay --sync \
   lib32-gamemode \
   gamescope \
   obs-studio \
-
-
-# TODO: when transitioned: sway swaybg wofi foot
+  sway \
+  swaybg \
+  wofi \
+  foot

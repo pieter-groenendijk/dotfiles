@@ -11,31 +11,6 @@ set $right l
 
 
 
-# Output configuration
-#
-# Docs: `man 5 sway-outputs`
-# Your outputs: `swaymsg -t get_outputs`
-
-output "Dell Inc. DELL U2412M 0FFXD312692L" {
-	mode 1920x1200@59.950Hz
-	transform 270
-	position 0 0
-	allow_tearing yes
-	max_render_time off
-	background ~/wallpapers/vertical-screen/forest-pond.jpeg fit #000000
-}
-
-output "LG Electronics LG FHD 403TFPG0W360" {
-	mode 1920x1080@100.000Hz
-	transform normal
-	position 1200 450
-	allow_tearing yes
-	max_render_time off
-	background ~/wallpapers/horizontal-screen/forest-pond.jpeg fit #000000
-}
-
-
-
 # Input configuration
 #
 # Docs: `man 5 sway-inputs`
@@ -258,5 +233,39 @@ bar {
         inactive_workspace #323232 #323232 #5c5c5c
     }
 }
+
+
+{{- if eq .chezmoi.hostname "compjeuterpc" }}
+# Machine-specific, namely 'compjeuterpc', Sway configuration file
+#
+# Docs: `man 5 sway`
+
+
+
+# Output configuration
+#
+# Docs: `man 5 sway-outputs`
+# Your outputs: `swaymsg -t get_outputs`
+
+output "Dell Inc. DELL U2412M 0FFXD312692L" {
+	mode 1920x1200@59.950Hz
+	transform 270
+	position 0 0
+	allow_tearing yes
+	max_render_time off
+	background ~/wallpapers/vertical-screen/forest-pond.jpeg fit #000000
+}
+
+output "LG Electronics LG FHD 403TFPG0W360" {
+	mode 1920x1080@100.000Hz
+	transform normal
+	position 1200 450
+	allow_tearing yes
+	max_render_time off
+	background ~/wallpapers/horizontal-screen/forest-pond.jpeg fit #000000
+}
+{{- end }}
+
+
 
 include /etc/sway/config.d/*
