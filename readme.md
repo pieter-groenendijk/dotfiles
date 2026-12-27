@@ -2,7 +2,7 @@
 
 **The dot-prefixed files and directories used to (somewhat) deterministically configure my desktop and laptop.** Using [chezmoi](https://www.chezmoi.io) these configurations can be stored both locally & remotely and applied without too much hassle.
 
-In general, one can speak of machine-specific and machine-universal configurations. Utilizing chezmoi's functionalities, mainly templating withing the `.chezmoiignore` file, machine-specific configuration is applied in accordance to the set hostname. The machine's hostname is thus what determines what machine-specific configuration is used. These configurations are elaborated on in below chapters.
+In general, one can speak of machine-specific and machine-universal configurations. Utilizing chezmoi's functionalities, mainly templating withing the `.chezmoiignore` file, machine-specific configuration is applied in accordance to its hostname. The machine's hostname is thus what determines what machine-specific configuration is used. These configurations are elaborated on in below chapters.
 
 ## Universal
 

@@ -1,7 +1,16 @@
-# .bash_profile
+{{- if eq .chezmoi.hostname "comptop" }}
 
-# Get the aliases and functions
-[ -f $HOME/.bashrc ] && . $HOME/.bashrc
+# .bashrc
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+
+# Terminal config
+alias ls='ls --color=auto'
+# PS1=username dir $ command
+PS1="\u \W \$ "
+export PATH="$HOME/.local/bin:$PATH"
 
 # Preparing XDG_RUNTIME_DIR
 userId=`id --user`
@@ -24,6 +33,4 @@ mkdir --parents "${XDG_RUNTIME_DIR}"
 
 export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR}"
 
-
-# Start window manager
-[ "$(tty)" = "/dev/tty1" ] && exec sway
+{{- end }}
