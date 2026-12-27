@@ -3,10 +3,10 @@ readme.md
 
 # Files ignored by 'comptop'; or in other words, if not 'comptop', ignore its configuration.
 {{- if ne .chezmoi.hostname "comptop" }}
-  /**/*-comptop*
+  *-comptop*
 {{- end }}
 
 # Files ignored by 'compjeuterpc'; or in other words, if not 'compjeuterpc', ignore its configuration.
 {{- if ne .chezmoi.hostname "compjeuterpc" }}
-  /**/*-compjeuterpc*
+  *-compjeuterpc*
 {{- end }}
