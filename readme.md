@@ -1,14 +1,26 @@
-# What's this?
+# Dotfiles
 
-Dotfiles for both my desktop and laptop to be able to reproduce these environments to the fullest.
+**The dot-prefixed files and directories used to (somewhat) deterministically configure my desktop and laptop.** Using [chezmoi](https://www.chezmoi.io) these configurations can be stored both locally & remotely and applied without too much hassle.
 
-Differentiating between desktop and laptop is done via chezmoi templating in the `.chezmoiignore` file, which with the different hostnames conditionally ignore files to apply.
+In general, one can speak of machine-specific and machine-universal configurations. Utilizing chezmoi's functionalities, mainly templating withing the `.chezmoiignore` file, machine-specific configuration is applied in accordance to the set hostname. The machine's hostname is thus what determines what machine-specific configuration is used. These configurations are elaborated on in below chapters.
 
-# PC v2
+## Universal
 
-## Hardware
+## Machine-specific
 
-## Software
+### Desktop
+
+_Hostname: 'compjeuterpc'_
+
+#### Context
+
+To be described
+
+#### Configuration
+
+To be described
+
+#### To Do
 
 - [x] **BTRFS**: For local snapshots
   - [ ] Defragment & balance: make work again
@@ -18,7 +30,10 @@ Differentiating between desktop and laptop is done via chezmoi templating in the
 - [ ] **Systemd** (Service Manager): While overkill, it
 
 - [ ] **Sway** (Window Manager)
-  - [ ] Configure displays
-  - [ ] Get audio working
-  - [ ] Get bluetooth working
+  - [x] Configure displays
+  - [x] Get audio working
+  - [x] Get bluetooth working
+  - [x] Get mouse working
+  - [x] Get key composing working
   - [ ] Integrate into systemd
+  - [ ] Remove unnecessary / old DE files and applications
