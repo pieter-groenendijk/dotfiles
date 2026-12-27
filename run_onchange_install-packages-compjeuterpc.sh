@@ -47,3 +47,6 @@ yay --sync \
   lib32-gamemode \
   gamescope \
   obs-studio \
+
+
+# TODO: when transitioned: sway swaybg wofi foot
