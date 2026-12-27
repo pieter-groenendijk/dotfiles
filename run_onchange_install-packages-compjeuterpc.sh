@@ -1,19 +1,25 @@
 #!/bin/bash
-# TODO: All packages, and maybe I should do some setup as well?
 
-echo "pre-updating"
+_print() {
+  local message="$1"
+  echo ""
+  echo "dotfiles -> $message"
+  echo ""
+}
+
+_print "pre-updating"
 sudo pacman --sync --refresh --sysupgrade
 
-echo "installing AUR-helper"
+_print "installing AUR-helper"
 sudo pacman --sync --needed base-devel git
 yaySrcDir="yay-src"
 git clone https://aur.archlinux.org/yay.git "$yaySrcDir"
 cd "$yaySrcDir"
 makepkg -si
 cd -
-rm -r "$yaySrcDir"
+rm -rf "$yaySrcDir"
 
-echo "installing packages"
+_print "installing packages"
 yay --sync --needed \
   linux \
   linux-firmware \
