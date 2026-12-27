@@ -1,10 +1,20 @@
 {{- if eq .chezmoi.hostname "compjeuterpc" }}
+# .bash_profile
 
 # Get the aliases and functions from .bashrc
 [ -f $HOME/.bashrc ] && . $HOME/.bashrc
 
 # Start WM
-[ "$(tty)" = "/dev/tty1" ] && exec sway
+if [ "($tty)" = "/dev/tty1" ]; then
+  exec sway
+else
+  read -p "Sway? [y/n]" -n 1 -r "reply"
+
+  if [[ $reply =~ ^[Yy]$ ]]; then
+    exec sway
+  fi
+fi
+
 {{- end }}
 
 
