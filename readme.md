@@ -45,3 +45,5 @@ To be described
   - [ ] Install portals (XDG Desktop Portal)
   - [ ] Integrate log handling into journalctl
   - [ ] Minimizing / Maximizing windows
+  - [ ] Screenshotting + Screencasting tool
+  - [ ] Screen sharing
