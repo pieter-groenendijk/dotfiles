@@ -42,3 +42,4 @@ To be described
   - [ ] Theming
   - [ ] Multi-monitor keybinds/controls
   - [ ] Install portals (XDG Desktop Portal)
+  - [ ] Integrate log handling into journalctl
