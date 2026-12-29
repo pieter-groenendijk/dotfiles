@@ -41,3 +41,4 @@ To be described
     - [ ] Automatic
   - [ ] Theming
   - [ ] Multi-monitor keybinds/controls
+  - [ ] Install portals (XDG Desktop Portal)
