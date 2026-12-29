@@ -41,5 +41,6 @@ To be described
     - [ ] Automatic
   - [ ] Theming
   - [ ] Multi-monitor keybinds/controls
+    - [ ] 1-5 -> by definition, screen 1 workspaces; 6-(1)0 -> by definition, screen 2 workspaces
   - [ ] Install portals (XDG Desktop Portal)
   - [ ] Integrate log handling into journalctl
