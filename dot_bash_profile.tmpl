@@ -5,10 +5,11 @@
 [ -f $HOME/.bashrc ] && . $HOME/.bashrc
 
 # Start WM
-if [ "($tty)" = "/dev/tty1" ]; then
+if [ "$(tty)" = "/dev/tty1" ]; then
   exec sway
 else
-  read -p "Sway? [y/n]" -n 1 -r "reply"
+  read -p "Sway? [y/n] " -n 1 -r "reply"
+  echo ""
 
   if [[ $reply =~ ^[Yy]$ ]]; then
     exec sway
